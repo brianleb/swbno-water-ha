@@ -21,7 +21,7 @@ handling; live operation after that update has not yet been confirmed.
 
 ### HACS custom repository
 
-After this project is published on GitHub:
+After the source has been pushed to [the GitHub repository](https://github.com/brianleb/swbno-water-ha):
 
 1. In HACS, open **Integrations** and choose **Custom repositories** from the
    three-dot menu.
@@ -80,7 +80,7 @@ telemetry or write the session token to disk; it is held in memory while the
 integration is running.
 
 This project is independent and is not affiliated with or supported by SWBNO.
-Please open a [GitHub issue](https://github.com/brianleb/swbno-water/issues) with
+Please open a [GitHub issue](https://github.com/brianleb/swbno-water-ha/issues) with
 Home Assistant version, integration version, and sanitized error details. Never
 include your password, account number, session token, cookies, or an unredacted
 debug log.

@@ -4,9 +4,9 @@
   "codeowners": ["@brianleb"],
   "config_flow": true,
   "dependencies": ["recorder"],
-  "documentation": "https://github.com/brianleb/swbno-water",
+  "documentation": "https://github.com/brianleb/swbno-water-ha",
   "integration_type": "service",
-  "issue_tracker": "https://github.com/brianleb/swbno-water/issues",
+  "issue_tracker": "https://github.com/brianleb/swbno-water-ha/issues",
   "iot_class": "cloud_polling",
   "requirements": [],
   "version": "0.1.1"

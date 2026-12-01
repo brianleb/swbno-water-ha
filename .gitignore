@@ -1,0 +1,15 @@
+.venv/
+.venv-*/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+**/.storage/
+**/secrets.yaml
+*.sqlite
+*.sqlite3

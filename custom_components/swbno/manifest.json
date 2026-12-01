@@ -1,0 +1,13 @@
+{
+  "domain": "swbno",
+  "name": "SWBNO Water (New Orleans)",
+  "codeowners": ["@brianleb"],
+  "config_flow": true,
+  "dependencies": ["recorder"],
+  "documentation": "https://github.com/brianleb/swbno-water",
+  "integration_type": "service",
+  "issue_tracker": "https://github.com/brianleb/swbno-water/issues",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.1"
+}

@@ -1,0 +1,49 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to SWBNO",
+        "description": "Use the username and password for myaccount.swbno.org.",
+        "data": {
+          "username": "Username",
+          "password": "Password",
+          "account_number": "Account number"
+        },
+        "data_description": {
+          "account_number": "The account number shown on your bill or in the portal, including the hyphen."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to SWBNO again",
+        "description": "The SWBNO portal rejected the saved password for {username}. Enter the current password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The username or password was rejected.",
+      "action_required": "Sign in at myaccount.swbno.org and complete the action the portal requests, then try again.",
+      "account_locked": "The portal locked sign-in after failed attempts. The integration waits 20 minutes before trying again.",
+      "invalid_account": "Hourly usage is unavailable for this account number.",
+      "invalid_account_format": "Enter digits separated by hyphens, as shown on your bill.",
+      "cannot_connect": "Could not reach myaccount.swbno.org.",
+      "unknown_response": "The portal returned an unexpected response.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "reauth_successful": "The password was updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "latest_day_usage": {
+        "name": "Latest day usage"
+      },
+      "data_through": {
+        "name": "Data through"
+      }
+    }
+  }
+}

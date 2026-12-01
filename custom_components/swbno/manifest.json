@@ -1,13 +1,14 @@
 {
   "domain": "swbno",
   "name": "SWBNO Water (New Orleans)",
+  "categories": ["water.meters_leak_detection"],
   "codeowners": ["@brianleb"],
   "config_flow": true,
   "dependencies": ["recorder"],
   "documentation": "https://github.com/brianleb/swbno-water-ha",
   "integration_type": "service",
-  "issue_tracker": "https://github.com/brianleb/swbno-water-ha/issues",
   "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/brianleb/swbno-water-ha/issues",
   "requirements": [],
   "version": "0.1.1"
 }
